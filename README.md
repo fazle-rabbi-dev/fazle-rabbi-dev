@@ -47,11 +47,9 @@ Hey, I'm
 
 ## About
 
-I'm a software developer focused on web development – I build websites and application software for the web, and occasionally for mobile and desktop.
+I'm a software developer focused on web development – I mainly build websites and web apps and rarely build mobile and desktop apps. I started learning web development in 2022 on a phone, and got my first laptop on Feb 28, 2025.
 
-I specialize in the MERN / Next.js / TypeScript stack, which is where I spend most of my time and enjoy working the most.
-
-My setup: Windows 11, Herdr, Nushell, Zen Browser, and a few custom AutoHotkey scripts to move faster.
+I feel comfortable working with the MERN/PERN stack, Next.js, and TypeScript – it's where I enjoy working the most. I'm always exploring better tools and workflows to be more productive (I'm a productivity enthusiast too).
 
 ## Projects
 ### Carefully crafted 
@@ -65,11 +63,11 @@ My setup: Windows 11, Herdr, Nushell, Zen Browser, and a few custom AutoHotkey s
 - 🏞️ [**Story Book**](https://story-book-fr.vercel.app/) - Storybook web app about the prophet's story
 - 🧩 [**WebView Apk Template**](https://github.com/fazle-rabbi-dev/Web-View-Apk-Template) - A crazy template for building tiny-sized Android app with `HTML/CSS/JS` and **Vite + React**
 - ⏰ [**Ambient Time**](https://github.com/the-softcraft/Ambient-Time) - Standby clock android app built with above template 
-- 🐺 [**NodeWolf**]() - Rust CLI to cleanup node_modules
-- 🔧 [**Portmaster**]() - Rust CLI to view and kill open port
-- ⚙️ [**Prox**]() - Rust CLI to to configure windows system proxy easily 
-- 🧲 [**Graft**]() - Rust CLI to to download sub directory of github repo
-- 🔨 [**Grove**]() - CLI to manage git worktree for agentic work
+- 🐺 [**NodeWolf**](https://github.com/fazle-rabbi-dev/nodewolf) - Rust CLI to cleanup node_modules
+- 🔧 [**Portmaster**](https://github.com/fazle-rabbi-dev/portmaster) - Rust CLI to view and kill open port
+- ⚙️ [**Prox**](https://github.com/fazle-rabbi-dev/prox) - Rust CLI to to configure windows system proxy easily 
+- 🧲 [**Graft**](https://github.com/fazle-rabbi-dev/graft) - Rust CLI to to download sub directory of github repo
+- 🔨 [**Grove**](https://github.com/fazle-rabbi-dev/grove) - CLI to manage git worktree for agentic work
 
 ## Tech Stack
 
@@ -93,6 +91,8 @@ My setup: Windows 11, Herdr, Nushell, Zen Browser, and a few custom AutoHotkey s
   <img height="40" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white&labelColor=333333&color=000000" alt="Vercel">
   <img height="40" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=2496ED&color=2496ED" alt="Docker">
 </p>
+
+> **My setup**: Windows 11, Herdr, Nushell, Zen Browser, and a few custom AutoHotkey scripts to move faster.
 
 <!--
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git,github,vercel,docker,vscode&theme=dark" /> -->
